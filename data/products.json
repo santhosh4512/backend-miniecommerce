@@ -1,0 +1,112 @@
+[
+  {
+    "name": "iPhone 15 Pro Max",
+    "price": 159999,
+    "description": "Latest Apple flagship smartphone",
+    "ratings": 4.9,
+    "images": [{"image":"https://m.media-amazon.com/images/I/81SigpJN1VL._SL1500_.jpg"}],
+    "category": "Mobile",
+    "seller": "Apple",
+    "stock": 30
+   
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "price": 124999,
+    "description": "AI powered premium smartphone",
+    "ratings": 4.8,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71OXmy3NMCL._SL1500_.jpg"}],
+    "category": "Mobile",
+    "seller": "Samsung",
+    "stock": 45
+   
+  },
+  {
+    "name": "OnePlus 12",
+    "price": 64999,
+    "description": "Fast performance Android phone",
+    "ratings": 4.6,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71d7rfSLswL._SL1500_.jpg"}],
+    "category": "Mobile",
+    "seller": "OnePlus",
+    "stock": 60
+   
+  },
+  {
+    "name": "MacBook Air M3",
+    "price": 99999,
+    "description": "Apple laptop with M3 chip",
+    "ratings": 4.9,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71jG+e7roXL._SL1500_.jpg"}],
+    "category": "Laptop",
+    "seller": "Apple",
+    "stock": 20
+   
+  },
+  {
+    "name": "Dell Inspiron 15 Laptop",
+    "price": 58000,
+    "description": "Laptop for coding and office work",
+    "ratings": 4.5,
+    "images": [{"image":"https://m.media-amazon.com/images/I/61l3W6p8VPL._SL1500_.jpg"}],
+    "category": "Laptop",
+    "seller": "Dell",
+    "stock": 35
+   
+  },
+  {
+    "name": "Sony WH-1000XM5 Headphone",
+    "price": 29999,
+    "description": "Premium wireless noise cancellation headphone",
+    "ratings": 4.7,
+    "images": [{"image":"https://m.media-amazon.com/images/I/61vH5Qy3vVL._SL1500_.jpg"}],
+    "category": "Electronics",
+    "seller": "Sony",
+    "stock": 70
+   
+  },
+  {
+    "name": "Apple Watch Series 10",
+    "price": 45999,
+    "description": "Smart watch with health tracking",
+    "ratings": 4.8,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71dVh3cK3qL._SL1500_.jpg"}],
+    "category": "Watch",
+    "seller": "Apple",
+    "stock": 25
+   
+  },
+  {
+    "name": "Nike Air Max Shoes",
+    "price": 8999,
+    "description": "Comfortable running shoes",
+    "ratings": 4.6,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71Z4p6XGQJL._SL1500_.jpg"}],
+    "category": "Shoes",
+    "seller": "Nike",
+    "stock": 100
+   
+  },
+  {
+    "name": "Canon EOS Camera",
+    "price": 72000,
+    "description": "Professional DSLR camera",
+    "ratings": 4.7,
+    "images": [{"image":"https://m.media-amazon.com/images/I/81w8ZqY0ZJL._SL1500_.jpg"}],
+    "category": "Camera",
+    "seller": "Canon",
+    "stock": 15
+  
+  },
+  {
+    "name": "JBL Bluetooth Speaker",
+    "price": 4999,
+    "description": "Portable wireless speaker",
+    "ratings": 4.5,
+    "images": [{"image":"https://m.media-amazon.com/images/I/71tW7m9n7JL._SL1500_.jpg"}],
+    "category": "Electronics",
+    "seller": "JBL",
+    "stock": 80
+   
+  }
+]
